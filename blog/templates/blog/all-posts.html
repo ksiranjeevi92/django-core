@@ -1,0 +1,9 @@
+{% block content %}
+<section id="all-posts">
+  <h2>My Collected Posts</h2>
+  <ul>
+    {% for posts in all_posts%} {% include "blog/includes/post.html" %} {%
+    endfor %}
+  </ul>
+</section>
+{% endblock %}
