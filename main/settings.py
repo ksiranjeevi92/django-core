@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     "blog",
     "book_outlet",
-    "reviews"
+    "reviews",
+    "profiles"
 ]
 
 MIDDLEWARE = [
@@ -124,6 +125,9 @@ STATIC_URL = 'static/'
 STATICFILES_DIR = [
     BASE_DIR / 'static'
 ]
+
+MEDIA_ROOT = BASE_DIR / "uploads"
+MEDIA_URL = "/user-media/"
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration

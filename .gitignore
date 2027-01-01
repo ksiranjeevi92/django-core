@@ -296,4 +296,6 @@ poetry.toml
 # LSP config files
 pyrightconfig.json
 
+temp
+
 # End of https://www.toptal.com/developers/gitignore/api/python,django,macos
