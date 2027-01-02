@@ -129,6 +129,8 @@ STATICFILES_DIR = [
 MEDIA_ROOT = BASE_DIR / "uploads"
 MEDIA_URL = "/user-media/"
 
+SESSION_COOKIE_AGE=120
+
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
